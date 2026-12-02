@@ -1,0 +1,3 @@
+Python es el lenguaje más usado en inteligencia artificial.
+¿Por qué? Porque Python tiene muchas librerías para analizar datos,
+y los datos son la base de la Inteligencia Artificial. ¡Python mola!
